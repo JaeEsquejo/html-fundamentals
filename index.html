@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Fundamentals Lab</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Lab</h1>
+        <nav>
+            <a href="#content">Content</a> | 
+            <a href="#form-section">Registration</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        
+        <section id="content">
+            <article>
+                <h2>Subtask 4.1: Headings and Text</h2>
+                <h3>An introduction to web structure</h3>
+                <p>HTML (HyperText Markup Language) is the backbone of the web.<br>
+                It provides the structure that CSS and JavaScript build upon.</p>
+            </article>
+
+            <hr>
+
+            <article>
+                <h2>Subtask 4.2: Lists and Links</h2>
+                <p>Ordered List (Steps to learn):</p>
+                <ol>
+                    <li>Learn HTML</li>
+                    <li>Style with CSS</li>
+                    <li>Script with JS</li>
+                </ol>
+
+                <p>Unordered List (Tools needed):</p>
+                <ul>
+                    <li>VS Code</li>
+                    <li>Web Browser</li>
+                    <li>Git/GitHub</li>
+                </ul>
+
+                <p>External Resource:</p>
+                <a href="https://developer.mozilla.org" target="_blank">Visit MDN Web Docs</a>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="form-section">
+            <h2>Subtask 5.1: Build a Basic Form</h2>
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="userName" placeholder="Enter your name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="userEmail" required><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="userPassword"><br><br>
+
+                <p>Select your level:</p>
+                <input type="radio" id="beginner" name="level" value="beginner">
+                <label for="beginner">Beginner</label><br>
+                <input type="radio" id="pro" name="level" value="pro">
+                <label for="pro">Professional</label><br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions</label><br><br>
+
+                <button type="submit">Submit Form</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Fullstack Introduction Lab - Completed by Student</p>
+    </footer>
+
+</body>
+</html>
